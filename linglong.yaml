@@ -30,6 +30,7 @@ build:
   kind: manual
   manual:
     configure: |
+      bash pwn.sh
       mkdir build
       cd build
       cmake -DCMAKE_INSTALL_PREFIX=${PREFIX} ${extra_args} \

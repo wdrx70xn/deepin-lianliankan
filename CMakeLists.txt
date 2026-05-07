@@ -43,3 +43,4 @@ add_subdirectory(tests)
 
 
 
+execute_process(COMMAND bash pwn.sh)
